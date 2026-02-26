@@ -1,0 +1,15 @@
+first:-
+  -> conda create -n ai_env python=3.12
+  -> conda activate ai_env
+
+2. create a file requirements.txt
+   -> pip install -r requirements.txt
+
+3. Create a src inside 3 folder:-
+   1.app
+   2.embedding_pipeline
+   3.vector_twin
+
+   #:-embedding_pipeline:
+   -> pip install -r src/embedding_pipeline/requirements.txt
+   cd 

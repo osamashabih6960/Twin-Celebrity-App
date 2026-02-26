@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+scikit-learn
+faiss-cpu
+transformers
+sentence-transformers
+fastapi
+uvicorn
+python-dotenv
